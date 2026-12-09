@@ -1,0 +1,18 @@
+{
+  "original_rows": 12,
+  "clean_rows": 11,
+  "missing_amounts_before": 1,
+  "missing_amounts_after_numeric_conversion": 1,
+  "duplicate_rows_removed": 1,
+  "duplicate_transaction_ids_removed": [
+    "TX006"
+  ],
+  "imputed_amount_count": 1,
+  "median_imputation_amount": 287.5,
+  "unexpected_categories": [],
+  "category_totals_inr": {
+    "Printing": 867.5,
+    "Refreshments": 1205.0,
+    "Travel": 1550.0
+  }
+}

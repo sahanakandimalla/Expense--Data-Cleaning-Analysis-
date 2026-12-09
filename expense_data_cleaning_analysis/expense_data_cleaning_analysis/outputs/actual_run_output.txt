@@ -1,0 +1,10 @@
+$ python src/expense_analysis.py
+Rows: 12 raw -> 11 clean
+Duplicate rows removed: 1
+Missing values imputed: 1 (median INR 287.50)
+
+Category totals (INR):
+    category  amount
+    Printing   867.5
+Refreshments  1205.0
+      Travel  1550.0

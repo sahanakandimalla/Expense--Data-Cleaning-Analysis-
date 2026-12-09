@@ -1,0 +1,12 @@
+transaction_id,category,amount
+TX001,Refreshments,450.0
+TX002,Printing,220.0
+TX003,Travel,600.0
+TX004,Refreshments,300.0
+TX005,Printing,287.5
+TX006,Travel,600.0
+TX007,Refreshments,180.0
+TX008,Printing,220.0
+TX009,Travel,350.0
+TX010,Refreshments,275.0
+TX011,Printing,140.0

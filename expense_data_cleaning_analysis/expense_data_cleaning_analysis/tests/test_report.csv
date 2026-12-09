@@ -1,0 +1,6 @@
+case_id,input,expected_behavior,actual_behavior,result
+N01,12 rows; duplicate TX006; one missing amount,11 clean rows; one duplicate removed; one amount imputed,12 raw -> 11 clean; removed=1; imputed=1,PASS
+B01,"(0, 3) test table",Raise a useful ValueError containing 'empty',Input dataset is empty.,PASS
+B02,"(2, 3) test table",Raise a useful ValueError containing 'All amounts',All amounts are missing or non-numeric; cannot calculate totals.,PASS
+B03,"Two rows, including category Venue",Retain rows and flag unexpected category,retained=2; flagged=['Venue'],PASS
+V01,Manual sum of four Refreshments entries,Exact total INR 1205.00,manual=1205.00; script=1205.00,PASS
